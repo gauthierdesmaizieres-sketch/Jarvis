@@ -339,7 +339,7 @@
 </div>
 
 <script>window.JARVIS_DATA = {
-"generatedAt": "2026-12-13T08:17:51.952003+00:00",
+"generatedAt": "2026-12-13T10:10:56.961674+00:00",
 "account": {},
 "globalClaudeMd": null,
 "skills": [
@@ -441,7 +441,7 @@
 },
 {
 "name": "impeccable",
-"description": "Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden, animate, or otherwise improve a frontend interface: websites, landing pages, dashboards, product UI, components, forms, settings, onboarding, empty states, and native iOS or Android screens. Handles UX review, hierarchy, layout, typography, color, motion, UX copy, accessibility, responsive behavior, edge cases, and capturing or documenting design systems (DESIGN.md, tokens). Also for making bland UI bolder, loud UI quieter, or ambitious visual effects. Not for backend-only or non-UI tasks.",
+"description": "Use to design, redesign, critique, audit, polish or animate a frontend: websites, landing pages, dashboards, app UI, components, native iOS/Android screens, or a design system (DESIGN.md).",
 "source": "user",
 "path": "",
 "usageCount": 0,
@@ -704,7 +704,38 @@
 "lastUsedAt": null
 }
 ],
-"agents": [],
+"agents": [
+{
+"name": "impeccable-asset-producer",
+"description": "Produces clean reusable raster assets from approved Impeccable mock references without redesigning the direction.",
+"source": "user",
+"path": ""
+},
+{
+"name": "impeccable-documenter",
+"description": "Records DESIGN.md and its sidecar from a finished Impeccable build, deriving the design system from the shipped artifact rather than from intentions.",
+"source": "user",
+"path": ""
+},
+{
+"name": "impeccable-finish-reviewer",
+"description": "Reviews a finished Impeccable build against its direction contract, the approved comp, and the chosen world's quality bar, returning an ordered list of material fixes.",
+"source": "user",
+"path": ""
+},
+{
+"name": "impeccable-manual-edit-applier",
+"description": "Applies leased Impeccable live manual copy-edit batches to source and returns canonical Apply results.",
+"source": "user",
+"path": ""
+},
+{
+"name": "impeccable-motion-reviewer",
+"description": "Reviews captured Impeccable motion for continuity, timing, craft, and reduced-motion behavior, returning evidence-cited material fixes.",
+"source": "user",
+"path": ""
+}
+],
 "commands": [],
 "plugins": [
 {
