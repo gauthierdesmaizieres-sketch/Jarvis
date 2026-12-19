@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Claude Code : le guide</title>
+<style>
+  body { font: 17px/1.6 Georgia, serif; max-width: 46em; margin: 2em auto; padding: 0 1.2em; color: #222; }
+  h1 { font-size: 2em; margin-bottom: .2em; }
+  h2 { margin-top: 1.8em; border-bottom: 2px solid #d97757; padding-bottom: .15em; }
+  code, kbd { font: 15px Consolas, monospace; background: #f3efe9; padding: .1em .35em; border-radius: 4px; }
+  .ex { background: #faf7f2; border-left: 4px solid #d97757; padding: .5em 1em; margin: .6em 0; }
+  table { border-collapse: collapse; width: 100%; }
+  td { border-top: 1px solid #ddd; padding: .45em .5em; vertical-align: top; }
+  td:first-child { white-space: nowrap; }
+  @media print { body { margin: 0; font-size: 13pt; } h2 { break-after: avoid; } .ex, tr { break-inside: avoid; } }
+</style>
+</head>
+<body>
+
+<h1>Claude Code : le guide</h1>
+<p>Claude est un assistant à qui on parle en français, comme à quelqu'un. Claude Code est la version qui travaille <strong>sur votre ordinateur</strong> : il peut lire et créer des fichiers, ranger des dossiers, écrire des programmes et les lancer. Il demande la permission avant d'agir.</p>
+
+<h2>1. Installer (une seule fois)</h2>
+<ol>
+  <li>Il faut un compte Claude à vous, avec un abonnement (Pro suffit) : <code>claude.ai</code>.</li>
+  <li>Télécharger le kit : <a href="kit-claude-parents.zip">kit-claude-parents.zip</a>, puis clic droit sur le fichier, <em>Extraire tout</em>.</li>
+  <li>Dans le dossier du kit, clic droit sur <code>installer.ps1</code> puis <em>Exécuter avec PowerShell</em>. Il installe Git, Python, Claude Code, puis les règles et les skills préparés pour vous.</li>
+  <li>Si Windows demande « Voulez-vous autoriser… », répondre Oui. À la fin, redémarrer le PC.</li>
+</ol>
+<p>Plus confortable encore : l'application <strong>Claude</strong> pour Windows (<code>claude.ai/download</code>), onglet <em>Code</em>. Elle utilise les mêmes règles et les mêmes skills.</p>
+
+<h2>2. Lancer</h2>
+<p>Dans l'application Claude : onglet <em>Code</em>, choisir un dossier, écrire.<br>
+Ou dans un terminal (touche Windows, taper « Terminal ») : aller dans un dossier puis taper <code>claude</code>.</p>
+<p>La première fois, il demande de se connecter : suivre le lien et se connecter à votre compte.</p>
+
+<h2>3. Quoi lui demander</h2>
+<p>Parlez normalement, en donnant le but et les détails utiles. Exemples :</p>
+<div class="ex">« Range les photos de mon dossier Téléchargements dans Images, un dossier par année. Montre-moi d'abord ce que tu vas faire. »</div>
+<div class="ex">« Écris une lettre de résiliation pour mon assurance habitation, contrat n° … , à envoyer en recommandé. Fais-en un document Word. »</div>
+<div class="ex">« Ce mail me dit que mon colis est bloqué et qu'il faut payer 1,99 €. C'est une arnaque ? » (coller le texte)</div>
+<div class="ex">« Prépare un tableau de nos dépenses du mois à partir de ce relevé (PDF dans Documents). »</div>
+<div class="ex">« Apprends-moi à programmer en Python. Commence par un petit programme qui calcule l'âge à partir d'une date de naissance, et explique chaque ligne. »</div>
+<div class="ex">« Fais-moi une petite page web pour présenter nos photos de vacances. »</div>
+
+<h2>4. Les commandes utiles</h2>
+<table>
+  <tr><td><code>/clear</code></td><td>Repartir d'une conversation vide. À faire quand on change de sujet : Claude va plus vite et consomme moins. Un rappel s'affiche après une longue pause.</td></tr>
+  <tr><td><code>/scan-repo lien</code></td><td>Avant d'installer un programme trouvé sur GitHub : Claude le lit et dit s'il est sûr.</td></tr>
+  <tr><td><code>/find-skills</code></td><td>Chercher un « skill », un savoir-faire qu'on peut ajouter à Claude.</td></tr>
+  <tr><td><code>/doc-coauthoring</code></td><td>Écrire à deux un long document.</td></tr>
+  <tr><td><code>/frontend-design</code></td><td>Faire une jolie page web.</td></tr>
+  <tr><td><kbd>Échap</kbd></td><td>Arrêter Claude s'il part dans la mauvaise direction.</td></tr>
+  <tr><td><kbd>↑</kbd></td><td>Retrouver le message précédent pour le corriger.</td></tr>
+</table>
+
+<h2>5. Ce que j'ai appris en l'utilisant</h2>
+<ul>
+  <li><strong>Une conversation = un sujet.</strong> Les longues conversations coûtent plus et Claude s'y perd. <code>/clear</code> souvent.</li>
+  <li><strong>Demander de montrer avant de faire.</strong> « Montre-moi d'abord » pour tout ce qui supprime, déplace ou envoie.</li>
+  <li><strong>Lire ce qu'il demande avant d'accepter.</strong> Quand Claude demande la permission de lancer une commande, il dit ce qu'elle fait : en cas de doute, répondre non et lui demander d'expliquer.</li>
+  <li><strong>Petit d'abord.</strong> Demander la version la plus simple, l'essayer, puis améliorer. Ça marche bien mieux que de tout demander d'un coup.</li>
+  <li><strong>Il se souvient.</strong> Dites-lui « retiens que… » (vos préférences, vos projets) : il le gardera pour les prochaines fois.</li>
+  <li><strong>Il peut se tromper.</strong> Pour la santé, l'argent ou le droit, vérifier auprès d'une vraie source ou d'un professionnel.</li>
+  <li><strong>Les skills</strong> sont des savoir-faire qu'on lui ajoute. Ceux du kit sont déjà installés ; pour en ajouter un autre, passer d'abord par <code>/scan-repo</code>.</li>
+</ul>
+
+<h2>6. Jamais</h2>
+<ul>
+  <li>Jamais donner à Claude un mot de passe, un code de carte bancaire, un code reçu par SMS. Il est réglé pour refuser : tapez-les vous-même sur le vrai site.</li>
+  <li>Jamais laisser Claude envoyer un mail ou payer sans avoir relu.</li>
+</ul>
+
+<p style="margin-top:2.5em;color:#777">Un souci ? Écrivez-le simplement à Claude : « J'ai ce message d'erreur, qu'est-ce que ça veut dire ? ». Et sinon, appelez-moi 🙂</p>
+</body>
+</html>
